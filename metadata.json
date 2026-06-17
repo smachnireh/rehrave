@@ -1,0 +1,6 @@
+{
+  "name": "rave reh",
+  "description": "Синхронный совместный просмотр YouTube через WebRTC",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
